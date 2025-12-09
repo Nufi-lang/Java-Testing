@@ -46,5 +46,10 @@ public class CalculatorTest {
     void testDivideByZero() {
         assertThrows(ArithmeticException.class, () -> calculator.divide(10, 0));
     }
+    @Test
+    void testisPalindrome() {
+        assertTrue(calculator.isPalindrome("malayalam"));
+        assertFalse(calculator.isPalindrome("Race"));
+    }
 }
 
